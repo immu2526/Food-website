@@ -1,5 +1,5 @@
 import { CartComponent } from "./Component/CartComponent";
-import { Home } from "./pages/home";
+import { Home } from "./pages/Home";
 import { BrowserRouter, Routes, Route } from "react-router";
 
 function App() {
