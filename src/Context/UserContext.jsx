@@ -8,6 +8,9 @@ export const UserContext = ({ children }) => {
   const [setcateogry, updatecateogry] = useState("");
   const [setCart, updateCart] = useState("");
   const [cartArry, updacartArry] = useState([]);
+
+  // calculation
+
   let data = {
     setval,
     updataval,
